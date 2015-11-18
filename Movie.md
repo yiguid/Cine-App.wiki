@@ -173,3 +173,37 @@ searchText
   }
 ]
 ```
+
+####收藏电影
+
+`post /movie/:movieId/favorite`
+
+#######参数
+
+movieId: 电影Id
+
+返回：
+
+```
+{
+message: '收藏成功'
+}
+```
+
+####取消收藏电影
+
+`post /movie/:movieId/unfavorite`
+
+#######参数
+
+movieId: 电影Id
+
+返回：
+
+```
+{
+message: '取消收藏成功'
+}
+```
+
+
