@@ -206,4 +206,11 @@ message: '取消收藏成功'
 }
 ```
 
+####根据movie id获取电影
+
+`GET /movie/:movieId`
+
+######参数
+
+movieId: 电影id
 
