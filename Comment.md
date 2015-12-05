@@ -2,8 +2,35 @@
 
 `GET /post/mostVoted`
 
+####回复评论
 
-####创建评论
+`POST /comment`
+
+######参数
+
+user: user id
+
+content: 评论内容
+
+comment: 短评id
+
+commentType: 3 (0 说戏, 1 定格, 3 短评)
+
+####创建说戏评论
+
+`POST /comment`
+
+######参数
+
+user: user id
+
+content: 评论内容
+
+story: 说戏id
+
+commentType: 0 (0 说戏, 1 定格, 3 短评)
+
+####创建定格评论
 
 `POST /comment`
 
@@ -14,6 +41,8 @@ user: user id
 content: 评论内容
 
 post: 定格id
+
+commentType: 1 (0 说戏, 1 定格, 3 短评)
 
 成功后返回：
 
