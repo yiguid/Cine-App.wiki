@@ -29,6 +29,19 @@ limit：限制返回多少条数据
 
 电影，定格或者标签，都可以用 `GET /object/:objectId` 来获取到对应id的对象。
 
+####修改用户个人信息、定格内容等等的说明
+
+比如：
+
+`PUT /auth/:authId`
+`PUT /post/:postId`
+
+`PUT`要修改的资源＋资源的id
+
+######参数
+
+要修改的字断，比如要修改用户的`nickname`,那么就传`nickname`作为参数。如果要修改定格的`content`则传`content`作为参数。
+
 
 
 
