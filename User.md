@@ -148,11 +148,18 @@ code: 200
 ######参数
 
 phone
+
 password
+
 nickname 昵称
+
 avatarURL 投降骑牛图片地址
+
 gender: 0男 1女
+
 city: 城市
+
+catalog: 用户认证等级（integer）：0是普通用户，1是匠人，2是达人。 
 
 ###登录
 
@@ -275,7 +282,7 @@ newPassword: 新密码
 }
 ```
 
-####查看自己的信息
+####查看自己的信息,获取我的关注列表followed，粉丝列表following, 收藏的电影favoritemovies
 
 `GET /me`
 
@@ -328,3 +335,17 @@ userId
     "message": "关注成功"
 }
 ```
+
+####获取所有用户
+
+`GET /users`
+
+####获取影匠、达人用户
+
+`GET /auth`
+
+参数
+
+catalog: 用户认证等级（integer）：0是普通用户，1是匠人，2是达人
+
+
