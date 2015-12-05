@@ -1,3 +1,8 @@
+
+电影会返回一个screenshots图片地址数组，图片地地址类似于：
+｀http://img3.douban.com/view/photo/albumicon/public/p698868473.jpg｀
+需要把`albumicon`改为`photo`，就会得出图片的正常大小图片.
+
 ####获取所有的电影
 
 `GET /movie`
