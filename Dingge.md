@@ -129,6 +129,14 @@ access_token: 登陆以后获取到的token
 ]
 ```
 
+####获取某个电影的定格
+
+`GET /post`
+
+参数
+
+movie： movie id
+
 ####获取某个用户的定格
 
 `GET /post?user=userId`
