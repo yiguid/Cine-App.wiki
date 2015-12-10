@@ -2,8 +2,17 @@
 
 `POST /story`
 
-######参数
-
+######json格式
+```
+{
+    "content": "说戏",
+    "title": "第一个说戏",
+    "image": "http://img4.doubanio.com/view/photo/photo/public/p2272207559.jpg",
+    "user": "564e934fc29cc83b070c2258",
+    "tags": ["563af4e079078a61273e9a69", "563af4e779078a61273e9a6b"],
+    "movie": "565c3e77c61b3d9312a73cf6"
+}
+```
 1. content: 内容
 2. title：标题
 3. image：图片
@@ -74,3 +83,11 @@
 ####获取赞次数降序排列的说戏
 
 `get /story/mostVoted`
+
+####获取某个用户的说戏
+
+`GET /story?user=userId`
+
+######参数
+
+userId: 用户id
