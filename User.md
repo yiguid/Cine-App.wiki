@@ -218,26 +218,11 @@ catalog: 用户认证等级（integer）：0是普通用户，1是匠人，2是�
 }
 ```
 
-###根据userId获取用户详情
+###根据userId获取用户详情(包括我的收藏、我的粉丝、我的关注、我的评论)
 
 `GET /auth/:id`
 
 成功后返回:
-
-```
-{
-  "user": "5636fbee17ac9b551b1fb20d",
-  "phone": 18628070739,
-  "password": "$2a$10$mpyAB2ECMos6K.iODUb5KenETRO9HsxnovFbsLJxjMigkxR1P8Jwq",
-  "nickname": "john",
-  "avatarURL": "",
-  "gender": 0,
-  "city": "",
-  "createdAt": "2015-11-02T06:00:14.838Z",
-  "updatedAt": "2015-11-03T01:34:06.566Z",
-  "id": "5636fbee17ac9b551b1fb20c"
-}
-```
 
 ###根据user ID删除User
 
@@ -336,6 +321,23 @@ userId
 }
 ```
 
+####取消关注某个用户
+
+`POST /me/unfollow/:userId`
+
+######参数
+
+userId
+
+成功后返回：
+
+```
+{
+    "message": "取消关注成功"
+}
+```
+
+
 ####获取所有用户
 
 `GET /users`
@@ -348,4 +350,10 @@ userId
 
 catalog: 用户认证等级（integer）：0是普通用户，1是匠人，2是达人
 
+####获取用户的粉丝
 
+`GET /auth/:authId/fans`
+
+####获取用户的关注
+
+`GET /auth/:authId/following`
