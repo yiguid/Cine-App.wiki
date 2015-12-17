@@ -15,6 +15,12 @@ http://fl.limijiaoyin.com:1337/
 }
 ```
 
+####排序
+
+如果要按创建时间排序，那么所有的get 方法都可以传一个`sort`参数
+
+比如：`sort=createdAt DESC` 按创建时间降序排列, `ASC`升序
+
 ####分页
 
 skip: 跳过多少数据
@@ -42,6 +48,28 @@ limit：限制返回多少条数据
 
 要修改的字断，比如要修改用户的`nickname`,那么就传`nickname`作为参数。如果要修改定格的`content`则传`content`作为参数。
 
+####根据id删除资源
 
+只需要传资源的id，加一个`DELETE`就可以了.
+
+比如：
+
+`DELETE /post/:postId` 根据定格id删除定格
+
+`DELETE /story/:storyId` 根据说戏id删除说戏
+
+####获取资源的个别字断的数据
+
+只需要在后面加上字断，就会只返回该字断的数据
+
+比如
+
+获取用户的定格
+
+`get /auth/:authId/posts`
+
+获取用户的说戏
+
+`get /auth/:authId/stories`
 
 
